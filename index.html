@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trainingsschema — 8 weken</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #f7f6f3; --surface: #ffffff; --border: #e2e0d8; --border-light: #ede9e0;
+    --text: #1a1917; --text-muted: #6b6860; --text-faint: #a09e97;
+    --green: #1D9E75; --green-light: #e1f5ee; --amber: #BA7517;
+    --accent: #1a1917; --radius: 10px; --radius-sm: 6px;
+  }
+  body { font-family: 'Inter', system-ui, sans-serif; background-color: var(--bg); color: var(--text); min-height: 100vh; padding: 2rem 1rem 4rem; position: relative; }
+  body::before {
+    content: ''; position: fixed; inset: 0;
+    background-image: url("data:image/webp;base64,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");
+    background-repeat: repeat; background-size: 280px auto; opacity: 0.06; pointer-events: none; z-index: 0;
+  }
+  .page { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+
+  /* ── login / config overlay ── */
+  .overlay { position: fixed; inset: 0; z-index: 100; background: var(--bg); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+  .overlay.hidden { display: none; }
+  .box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; width: 100%; max-width: 400px; }
+  .box h2 { font-size: 20px; font-weight: 600; margin-bottom: 6px; }
+  .box p { font-size: 13px; color: var(--text-muted); margin-bottom: 1.25rem; line-height: 1.5; }
+  .box label { display: block; font-size: 11px; font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: 0.07em; color: var(--text-faint); margin-bottom: 4px; }
+  .box input {
+    width: 100%; padding: 9px 12px; font-size: 13px; border: 1px solid var(--border);
+    border-radius: var(--radius-sm); font-family: 'Inter', sans-serif; color: var(--text);
+    background: var(--bg); margin-bottom: 12px;
+  }
+  .box input:focus { outline: none; border-color: var(--green); }
+  .box .hint { font-size: 11px; color: var(--text-faint); margin-top: -8px; margin-bottom: 12px; line-height: 1.4; }
+  .box-actions { display: flex; gap: 8px; margin-top: 4px; }
+  .btn-full { flex: 1; padding: 10px; font-size: 13px; font-weight: 500; background: var(--accent); color: #fff; border: none; border-radius: var(--radius-sm); cursor: pointer; font-family: 'Inter', sans-serif; }
+  .btn-full:hover { opacity: 0.88; }
+  .btn-full.secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+  .btn-full.secondary:hover { background: var(--bg); }
+  .config-note { font-size: 12px; color: var(--amber); margin-top: 10px; padding: 8px 10px; background: #faeeda; border-radius: var(--radius-sm); line-height: 1.4; }
+
+  /* ── header ── */
+  .header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); flex-wrap: wrap; gap: 1rem; }
+  .header-left { display: flex; flex-direction: column; gap: 4px; }
+  .header-eyebrow { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-faint); }
+  .header-title { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; color: var(--text); line-height: 1.2; }
+  .header-right { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .user-badge { font-size: 12px; color: var(--text-muted); display: flex; align-items: center; gap: 6px; }
+  .user-badge strong { color: var(--text); }
+  .sync-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--text-faint); display: inline-block; }
+  .sync-dot.ok { background: var(--green); }
+  .sync-dot.saving { background: var(--amber); }
+
+  /* ── stat strip ── */
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 1.75rem; }
+  .stat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+  .stat-label { font-size: 11px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 4px; font-family: 'DM Mono', monospace; }
+  .stat-val { font-size: 24px; font-weight: 600; color: var(--text); }
+
+  /* ── buttons ── */
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; font-size: 13px; font-weight: 500; font-family: 'Inter', sans-serif; border-radius: 100px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; transition: all 0.12s; }
+  .btn:hover { background: var(--bg); border-color: var(--text-muted); }
+  .btn-save { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn-save:hover { opacity: 0.88; }
+
+  /* ── week card ── */
+  .week { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+  .week-hdr { display: flex; align-items: center; justify-content: space-between; padding: 12px 18px; cursor: pointer; user-select: none; background: var(--surface); transition: background 0.12s; }
+  .week-hdr:hover { background: var(--bg); }
+  .week-hdr-left { display: flex; align-items: center; gap: 12px; }
+  .week-num { font-family: 'DM Mono', monospace; font-size: 11px; font-weight: 500; color: var(--text-faint); letter-spacing: 0.06em; min-width: 46px; }
+  .week-hdr-right { display: flex; align-items: center; gap: 12px; }
+  .pbar-track { width: 64px; height: 3px; background: var(--border); border-radius: 2px; overflow: hidden; }
+  .pbar-fill { height: 3px; background: var(--green); border-radius: 2px; transition: width 0.3s; }
+  .stars { display: flex; gap: 2px; }
+  .star { font-size: 15px; cursor: pointer; color: var(--border); transition: color 0.1s; line-height: 1; }
+  .star.on { color: var(--amber); }
+  .chevron { font-size: 18px; color: var(--text-faint); transition: transform 0.2s; display: inline-block; }
+  .week-body { display: none; border-top: 1px solid var(--border-light); }
+  .week-body.open { display: block; }
+
+  /* ── day block ── */
+  .day-block { padding: 14px 18px; border-bottom: 1px solid var(--border-light); }
+  .day-block:last-of-type { border-bottom: none; }
+  .day-hdr { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+  .day-name { font-size: 13px; font-weight: 600; color: var(--text); }
+  .day-count { font-size: 11px; color: var(--text-faint); font-family: 'DM Mono', monospace; }
+
+  /* ── exercise table ── */
+  .ex-table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  .ex-table thead th { font-size: 10px; font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-faint); text-align: left; padding: 0 6px 6px; font-weight: 500; border-bottom: 1px solid var(--border-light); }
+  .ex-table thead th:first-child { width: 28px; text-align: center; }
+  .ex-table thead th:nth-child(3), .ex-table thead th:nth-child(4), .ex-table thead th:nth-child(5) { width: 70px; }
+  .ex-table thead th:last-child { width: 110px; }
+  .ex-table tbody tr { border-bottom: 1px solid var(--border-light); }
+  .ex-table tbody tr:last-child { border-bottom: none; }
+  .ex-table tbody td { padding: 5px 6px; vertical-align: middle; }
+  .ex-num { font-size: 11px; color: var(--text-faint); text-align: center; font-family: 'DM Mono', monospace; }
+  .ex-table input { width: 100%; font-size: 12px; font-family: 'Inter', sans-serif; padding: 5px 8px; border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; color: var(--text); transition: border-color 0.12s, background 0.12s; }
+  .ex-table input::placeholder { color: var(--text-faint); }
+  .ex-table input:hover { border-color: var(--border); background: var(--bg); }
+  .ex-table input:focus { outline: none; border-color: var(--green); background: var(--green-light); }
+
+  /* ── note area ── */
+  .note-area { padding: 14px 18px; border-top: 1px solid var(--border-light); }
+  .note-lbl { font-size: 10px; font-family: 'DM Mono', monospace; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-faint); margin-bottom: 6px; }
+  .note-area textarea { width: 100%; font-size: 13px; font-family: 'Inter', sans-serif; padding: 8px 10px; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); resize: vertical; min-height: 52px; transition: border-color 0.12s; }
+  .note-area textarea:focus { outline: none; border-color: var(--green); }
+
+  /* ── toast ── */
+  .toast { position: fixed; bottom: 24px; right: 24px; background: var(--text); color: #fff; font-size: 13px; font-weight: 500; padding: 10px 18px; border-radius: 100px; opacity: 0; transform: translateY(8px); transition: opacity 0.2s, transform 0.2s; pointer-events: none; z-index: 99; }
+  .toast.show { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 600px) {
+    .stats { grid-template-columns: repeat(2, 1fr); }
+    .ex-table thead th:nth-child(5), .ex-table tbody td:nth-child(5) { display: none; }
+    .header-title { font-size: 22px; }
+    .header-right { gap: 6px; }
+  }
+</style>
+</head>
+<body>
+
+
+
+<!-- ── Stap 2: Naam invullen ── -->
+<div class="overlay hidden" id="overlay-login">
+  <div class="box">
+    <h2>Welkom</h2>
+    <p>Vul je naam in om je persoonlijke trainingsschema te openen. Succes met trainen!</p>
+    <label>Jouw naam</label>
+    <input type="text" id="login-name" placeholder="bijv. Lisa" maxlength="40" autocomplete="off">
+    <div class="box-actions">
+      <button class="btn-full" id="login-btn">Schema openen</button>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+  <header class="header">
+    <div class="header-left">
+      <span class="header-eyebrow">Progressietracker</span>
+      <h1 class="header-title">Trainingsschema</h1>
+    </div>
+    <div class="header-right">
+      <div class="user-badge"><span class="sync-dot" id="sync-dot"></span> <strong id="user-label"></strong></div>
+      <button class="btn" id="btn-switch">Uitloggen</button>
+      <button class="btn" id="btn-reset">Wissen</button>
+      <button class="btn btn-save" id="btn-save">Opslaan</button>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-label">Trainingsdagen</div><div class="stat-val" id="s-days">0</div></div>
+    <div class="stat"><div class="stat-label">Actieve weken</div><div class="stat-val" id="s-weeks">0/8</div></div>
+    <div class="stat"><div class="stat-label">Voortgang</div><div class="stat-val" id="s-pct">0%</div></div>
+    <div class="stat"><div class="stat-label">Gem. score</div><div class="stat-val" id="s-stars">—</div></div>
+  </div>
+
+  <div id="grid"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!-- Firebase SDK -->
+<script type="module">
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
+import { getFirestore, doc, getDoc, setDoc } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js';
+
+const DAYS = ['Maandag','Dinsdag','Woensdag','Donderdag','Vrijdag','Zaterdag','Zondag'];
+const NEXS = 6, WEEKS = 8;
+const USER_KEY = 'ts_username';
+let db, currentUser = '', data = [];
+
+const FIREBASE_CFG = {
+  apiKey: "AIzaSyBrarB3miEolUMWmnffGrRU3HUjatDnYs0",
+  authDomain: "trainingsschema-5c90a.firebaseapp.com",
+  projectId: "trainingsschema-5c90a",
+  storageBucket: "trainingsschema-5c90a.appspot.com",
+  messagingSenderId: "844928545207",
+  appId: "1:844928545207:web:67037eb9231b8bad0fb832"
+};
+
+const app = initializeApp(FIREBASE_CFG);
+db = getFirestore(app);
+
+function mkData() {
+  return Array.from({length: WEEKS}, () => ({
+    stars: 0, note: '',
+    days: Array.from({length: 7}, () => ({
+      ex: Array.from({length: NEXS}, () => ({name:'',sets:'',reps:'',kg:'',note:''}))
+    }))
+  }));
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+function setSyncDot(state) {
+  const d = document.getElementById('sync-dot');
+  d.className = 'sync-dot' + (state === 'ok' ? ' ok' : state === 'saving' ? ' saving' : '');
+}
+
+async function loadData() {
+  setSyncDot('saving');
+  try {
+    const ref = doc(db, 'users', currentUser.toLowerCase().trim());
+    const snap = await getDoc(ref);
+    data = snap.exists() ? snap.data().schema : mkData();
+  } catch(e) {
+    data = mkData();
+    showToast('Kon data niet laden — offline modus');
+  }
+  setSyncDot('ok');
+  render(); updateStats();
+}
+
+async function saveData() {
+  setSyncDot('saving');
+  try {
+    const ref = doc(db, 'users', currentUser.toLowerCase().trim());
+    await setDoc(ref, { schema: data, updatedAt: new Date().toISOString() });
+    setSyncDot('ok');
+    showToast('Opgeslagen ✓');
+  } catch(e) {
+    setSyncDot('');
+    showToast('Opslaan mislukt — controleer je verbinding');
+  }
+}
+
+startLogin();
+
+// ── Login ──
+function startLogin() {
+  const saved = localStorage.getItem(USER_KEY);
+  if (saved) { doLogin(saved); } else { document.getElementById('overlay-login').classList.remove('hidden'); }
+}
+
+function doLogin(name) {
+  currentUser = name;
+  localStorage.setItem(USER_KEY, name);
+  document.getElementById('user-label').textContent = name;
+  document.getElementById('overlay-login').classList.add('hidden');
+  loadData();
+}
+
+document.getElementById('login-btn').onclick = () => {
+  const name = document.getElementById('login-name').value.trim();
+  if (!name) { document.getElementById('login-name').focus(); return; }
+  doLogin(name);
+};
+document.getElementById('login-name').addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('login-btn').click(); });
+
+document.getElementById('btn-switch').onclick = () => {
+  localStorage.removeItem(USER_KEY);
+  currentUser = '';
+  document.getElementById('login-name').value = '';
+  document.getElementById('overlay-login').classList.remove('hidden');
+  setTimeout(() => document.getElementById('login-name').focus(), 50);
+};
+
+document.getElementById('btn-save').onclick = saveData;
+document.getElementById('btn-reset').onclick = () => {
+  if (confirm('Weet je zeker dat je alle data wilt wissen?')) { data = mkData(); saveData(); render(); updateStats(); }
+};
+
+// ── Schema logic ──
+function dayProgress(w, d) { return data[w].days[d].ex.filter(e => e.name.trim()).length; }
+function weekProgress(w) { return data[w].days.filter((_, d) => dayProgress(w, d) > 0).length; }
+
+function updateStats() {
+  let days = 0, activeW = 0, starSum = 0, starCnt = 0;
+  data.forEach(w => {
+    let has = false;
+    w.days.forEach(d => { if (d.ex.some(e => e.name.trim())) { days++; has = true; } });
+    if (has) activeW++;
+    if (w.stars > 0) { starSum += w.stars; starCnt++; }
+  });
+  document.getElementById('s-days').textContent = days;
+  document.getElementById('s-weeks').textContent = activeW + '/8';
+  document.getElementById('s-pct').textContent = Math.round(activeW / WEEKS * 100) + '%';
+  document.getElementById('s-stars').textContent = starCnt ? (starSum/starCnt).toFixed(1) + ' ★' : '—';
+}
+
+function render() {
+  const grid = document.getElementById('grid');
+  grid.innerHTML = '';
+  for (let w = 0; w < WEEKS; w++) {
+    const pct = Math.round(weekProgress(w) / 7 * 100);
+    const card = document.createElement('div'); card.className = 'week';
+    const hdr = document.createElement('div'); hdr.className = 'week-hdr'; hdr.setAttribute('aria-expanded','false');
+    hdr.innerHTML = `
+      <div class="week-hdr-left">
+        <span class="week-num">WK ${String(w+1).padStart(2,'0')}</span>
+        <div class="pbar-track"><div class="pbar-fill" style="width:${pct}%" id="pb-${w}"></div></div>
+      </div>
+      <div class="week-hdr-right">
+        <div class="stars" id="st-${w}"></div>
+        <span class="chevron" id="cv-${w}">&#8964;</span>
+      </div>`;
+    card.appendChild(hdr);
+    const body = document.createElement('div'); body.className = 'week-body'; body.id = 'bd-'+w;
+    DAYS.forEach((dayName, d) => {
+      const f = dayProgress(w, d);
+      const db2 = document.createElement('div'); db2.className = 'day-block';
+      db2.innerHTML = `<div class="day-hdr"><span class="day-name">${dayName}</span><span class="day-count" id="dc-${w}-${d}">${f} / ${NEXS} ingevuld</span></div>`;
+      const tbl = document.createElement('table'); tbl.className = 'ex-table';
+      tbl.innerHTML = `<thead><tr><th>#</th><th>Oefening</th><th>Sets</th><th>Reps</th><th>Gewicht</th><th>Notitie</th></tr></thead><tbody id="tb-${w}-${d}"></tbody>`;
+      db2.appendChild(tbl);
+      const tbody = tbl.querySelector('tbody');
+      for (let e = 0; e < NEXS; e++) {
+        const ex = data[w].days[d].ex[e];
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="ex-num">${e+1}</td>
+          <td><input type="text" placeholder="bijv. squat" value="${ex.name}" data-w="${w}" data-d="${d}" data-e="${e}" data-f="name"></td>
+          <td><input type="text" placeholder="3" value="${ex.sets}" data-w="${w}" data-d="${d}" data-e="${e}" data-f="sets"></td>
+          <td><input type="text" placeholder="10" value="${ex.reps}" data-w="${w}" data-d="${d}" data-e="${e}" data-f="reps"></td>
+          <td><input type="text" placeholder="60 kg" value="${ex.kg}" data-w="${w}" data-d="${d}" data-e="${e}" data-f="kg"></td>
+          <td><input type="text" placeholder="opmerking" value="${ex.note}" data-w="${w}" data-d="${d}" data-e="${e}" data-f="note"></td>`;
+        tbody.appendChild(tr);
+      }
+      body.appendChild(db2);
+    });
+    const na = document.createElement('div'); na.className = 'note-area';
+    na.innerHTML = `<div class="note-lbl">Weeknotitie</div><textarea placeholder="Hoe voelde deze week? Doelen behaald?" data-w="${w}">${data[w].note}</textarea>`;
+    body.appendChild(na);
+    card.appendChild(body);
+    grid.appendChild(card);
+    hdr.addEventListener('click', () => {
+      const open = body.classList.toggle('open');
+      hdr.setAttribute('aria-expanded', open);
+      document.getElementById('cv-'+w).style.transform = open ? 'rotate(180deg)' : '';
+    });
+    const stEl = document.getElementById('st-'+w);
+    for (let s = 1; s <= 5; s++) {
+      const sp = document.createElement('span');
+      sp.className = 'star' + (data[w].stars >= s ? ' on' : '');
+      sp.textContent = '★'; sp.title = s + ' ster' + (s !== 1 ? 'ren' : '');
+      sp.onclick = ev => { ev.stopPropagation(); data[w].stars = data[w].stars === s ? 0 : s; render(); updateStats(); };
+      stEl.appendChild(sp);
+    }
+  }
+  grid.addEventListener('input', e => {
+    const el = e.target;
+    if (el.tagName === 'TEXTAREA' && el.dataset.w !== undefined) { data[+el.dataset.w].note = el.value; return; }
+    if (el.dataset.f) {
+      const w = +el.dataset.w, d = +el.dataset.d, ex = +el.dataset.e;
+      data[w].days[d].ex[ex][el.dataset.f] = el.value;
+      const f = dayProgress(w, d);
+      const dc = document.getElementById('dc-'+w+'-'+d); if (dc) dc.textContent = f + ' / ' + NEXS + ' ingevuld';
+      const pb = document.getElementById('pb-'+w); if (pb) pb.style.width = Math.round(weekProgress(w)/7*100) + '%';
+      updateStats();
+    }
+  });
+  updateStats();
+}
+</script>
+</body>
+</html>
